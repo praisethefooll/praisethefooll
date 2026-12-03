@@ -16,16 +16,16 @@ I'm looking for ML engineer and research assistant roles. Feel free to reach out
 
 ## Featured projects
 
-## [Image Popularity Prediction](LINK) — Master's thesis, 2023
+## Image Popularity Prediction — Master's thesis, 2023
 Can you predict how popular a Reddit image post will be before anyone votes on it? I collected my own dataset through the Reddit API (images, captions, metadata and popularity metrics) and tested pretrained ImageNet models and NLP models, separately and together. The best combination, VGG19 + XLNet, reached a **Spearman correlation of 0.73**.
 📄 [Read the thesis](https://dspace.cuni.cz/handle/20.500.11956/192561)
 `PyTorch` `Computer Vision` `NLP` `Multimodal`
 
-## [Brain Cancer Gene Marker Identification](LINK)
+## Brain Cancer Gene Marker Identification
 Gene-expression data has thousands of features and few samples. I used PCA and t-SNE to explore its structure, then trained classifiers to find candidate genes linked to brain cancer.
 `scikit-learn` `PCA` `t-SNE` `Classification`
 
-## [US Fatal Police Shootings Analysis](LINK)
+## US Fatal Police Shootings Analysis
 I merged US fatal police shooting records with city-level census data on income, poverty, education and racial makeup. Then I compared seven classifiers (k-NN, linear and RBF SVM, decision tree, random forest, MLP and AdaBoost) using per-class precision, recall and confusion matrices.
 `pandas` `scikit-learn` `Data Analysis`
 
