@@ -7,6 +7,12 @@ Most of my work is in deep learning, especially models that combine images and t
 > These projects were moved here from my old GitHub account with username sericsheon, which I lost access to. That's why the commit dates are newer than when the work was actually done.
 
 ---
+## Get in touch
+
+I'm looking for ML engineer and research assistant roles. Feel free to reach out.
+
+[LinkedIn](https://linkedin.com/in/shubham-4b832810a) · shubhamsh2208@gmail.com
+
 
 ## Featured projects
 
@@ -23,10 +29,6 @@ Gene-expression data has thousands of features and few samples. I used PCA and t
 I merged US fatal police shooting records with city-level census data on income, poverty, education and racial makeup. Then I compared seven classifiers (k-NN, linear and RBF SVM, decision tree, random forest, MLP and AdaBoost) using per-class precision, recall and confusion matrices.
 `pandas` `scikit-learn` `Data Analysis`
 
-### [Monitoring Cyber Attacks and Analysis of Breaches](LINK) — published in IJRTE
-I built time-series and stochastic models to forecast how often data breaches happen and how the risk changes over time.
-`Time Series` `Statistics`
-
 ---
 
 ## Publications
@@ -42,8 +44,4 @@ I built time-series and stochastic models to forecast how often data breaches ha
 **Data:** pandas · NumPy · Jupyter
 **Other:** Git · Linux
 
-## Get in touch
 
-I'm looking for ML engineer and research assistant roles. Feel free to reach out.
-
-[LinkedIn](https://linkedin.com/in/shubham-4b832810a) · shubhamsh2208@gmail.com
